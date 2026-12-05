@@ -16,6 +16,7 @@
 .gitattributes text eol=lf
 
 # 二进制
+*.svg   text eol=lf
 *.png   binary
 *.jpg   binary
 *.zip   binary
