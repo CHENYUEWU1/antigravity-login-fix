@@ -1,0 +1,21 @@
+# 统一换行，避免跨平台 clone 后脚本失效
+* text=auto
+
+# PowerShell / 批处理必须是 CRLF（并且 .ps1 需要带 BOM，已在仓库文件中处理）
+*.ps1   text eol=crlf
+*.cmd   text eol=crlf
+*.bat   text eol=crlf
+
+# 文档与其它脚本用 LF
+*.md    text eol=lf
+*.sh    text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# 二进制
+*.png   binary
+*.jpg   binary
+*.zip   binary

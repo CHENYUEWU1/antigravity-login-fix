@@ -1,0 +1,45 @@
+# Antigravity Login Fix —— 忽略规则
+
+# ---- 日志与本地诊断产物 ----
+*.log
+logs/
+diagnose-report*.txt
+*.etl
+
+# ---- 个人环境信息（严禁提交）----
+# 这些文件常包含账号、token、机器路径，务必不要上传
+.env
+.env.*
+*.secret
+config.local.*
+local-notes/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/images/*.png
+!docs/images/*.jpg
+
+# ---- 系统与编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ---- 依赖 ----
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# ---- 构建产物 ----
+dist/
+build/
+*.zip
+!releases/*.zip
+
+# ---- PowerShell 临时 ----
+*.tmp
+*.bak
