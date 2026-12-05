@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="560" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#1f2328">三层根因模型</text>
+  <text x="40" y="68" font-size="13" fill="#59636e">修完一层会"冒出"下一层的报错，这是正常进度</text>
+
+  <!-- Layer 1 -->
+  <rect x="40" y="94" width="840" height="120" rx="10" fill="#fff5f5" stroke="#f5b3b3" stroke-width="1.5"/>
+  <rect x="40" y="94" width="6" height="120" rx="3" fill="#d1242f"/>
+  <text x="68" y="124" font-size="15" font-weight="700" fill="#1f2328">第 1 层 · 网络</text>
+  <text x="68" y="148" font-size="13" fill="#59636e">language_server.exe 是 Go 程序，不读 Windows 系统代理，自己解析 DNS 后直连 Google IP。</text>
+  <rect x="68" y="160" width="530" height="30" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="80" y="180" font-size="12" fill="#cf222e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">dial tcp 172.217.x.x:443: i/o timeout</text>
+  <text x="620" y="172" font-size="12" fill="#59636e">现象：转圈几分钟后失败</text>
+  <text x="620" y="190" font-size="12" fill="#0969da" font-weight="600">→ 方案 A</text>
+
+  <!-- arrow -->
+  <path d="M460 214 L460 236" stroke="#8c959f" stroke-width="2" marker-end="url(#a1)"/>
+  <defs>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+
+  <!-- Layer 2 -->
+  <rect x="40" y="240" width="840" height="130" rx="10" fill="#fff8e6" stroke="#f0c36d" stroke-width="1.5"/>
+  <rect x="40" y="240" width="6" height="130" rx="3" fill="#bf8700"/>
+  <text x="68" y="270" font-size="15" font-weight="700" fill="#1f2328">第 2 层 · 验证方式</text>
+  <text x="68" y="294" font-size="13" fill="#59636e">授权码已换到 token（成功），但 Google 插入一道"设备可信度提升"验证。</text>
+  <text x="68" y="314" font-size="13" fill="#59636e">从 Antigravity 内部点 Verify 只会拿到"扫码 + 手机发短信"这一条路。</text>
+  <rect x="68" y="326" width="530" height="30" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="80" y="346" font-size="12" fill="#bf8700" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">failure_kind=ineligible  (last_step=code_exchanged)</text>
+  <text x="620" y="336" font-size="12" fill="#59636e">现象：提示 verify</text>
+  <text x="620" y="354" font-size="12" fill="#59636e">your account</text>
+  <text x="620" y="374" font-size="12" fill="#0969da" font-weight="600">→ 方案 B + C</text>
+
+  <!-- arrow -->
+  <path d="M460 370 L460 392" stroke="#8c959f" stroke-width="2" marker-end="url(#a1)"/>
+
+  <!-- Layer 3 -->
+  <rect x="40" y="396" width="840" height="120" rx="10" fill="#f2f6ff" stroke="#a5bdf5" stroke-width="1.5"/>
+  <rect x="40" y="396" width="6" height="120" rx="3" fill="#0969da"/>
+  <text x="68" y="426" font-size="15" font-weight="700" fill="#1f2328">第 3 层 · 账号资格</text>
+  <text x="68" y="450" font-size="13" fill="#59636e">loadCodeAssist 拿不到项目或订阅，返回空 location / 空 tier。</text>
+  <rect x="68" y="462" width="530" height="30" rx="5" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="80" y="482" font-size="12" fill="#0969da" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">SetLocation: ""   SetUserTier: ""   reason=ineligible</text>
+  <text x="620" y="472" font-size="12" fill="#59636e">现象：验证过了仍失败</text>
+  <text x="620" y="490" font-size="12" fill="#0969da" font-weight="600">→ 换账号 / 建项目</text>
+
+  <text x="40" y="544" font-size="11" fill="#8c959f">本图对应 README 第 3 节 · 每层的判断依据与处理见对应章节</text>
+</svg>

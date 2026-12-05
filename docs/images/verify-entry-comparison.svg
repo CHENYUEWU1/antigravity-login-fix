@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="600" viewBox="0 0 920 600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="600" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#1f2328">同样是验证，入口不同，给的方式完全不同</text>
+  <text x="40" y="68" font-size="13" fill="#59636e">这是本仓库最核心的一条结论：不是工具不行，是入口错了</text>
+
+  <!-- LEFT -->
+  <rect x="40" y="94" width="400" height="440" rx="12" fill="#fff5f5" stroke="#f5b3b3" stroke-width="1.5"/>
+  <text x="64" y="126" font-size="14" font-weight="700" fill="#cf222e">入口 A · 不推荐</text>
+  <text x="64" y="150" font-size="13" fill="#1f2328">在 Antigravity 内点 Verify</text>
+
+  <rect x="64" y="164" width="352" height="52" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="76" y="184" font-size="11" fill="#59636e">页面</text>
+  <text x="76" y="203" font-size="11" fill="#cf222e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">/v3/signin/challenge/iap/qrcode</text>
+
+  <text x="64" y="240" font-size="12" fill="#59636e">页面提供的方式</text>
+  <rect x="64" y="250" width="352" height="34" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="78" y="272" font-size="12" fill="#1f2328">✗ 扫描二维码（需用手机发短信）</text>
+
+  <rect x="64" y="300" width="352" height="70" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-dasharray="4 3"/>
+  <text x="78" y="322" font-size="12" fill="#8c959f">✗ 没有「尝试其他方式」</text>
+  <text x="78" y="342" font-size="12" fill="#8c959f">✗ 没有「验证电话号码」</text>
+  <text x="78" y="362" font-size="11" fill="#8c959f">国内号码发国际短信常失败</text>
+
+  <rect x="64" y="392" width="352" height="76" rx="8" fill="#ffffff" stroke="#f5b3b3"/>
+  <text x="78" y="414" font-size="12" font-weight="600" fill="#cf222e">结果</text>
+  <text x="78" y="436" font-size="12" fill="#1f2328">只能收、不能发短信的人 卡死在这里</text>
+  <text x="78" y="456" font-size="11" fill="#59636e">在此页用降级工具必然报错：缺 SNlM0e 令牌</text>
+
+  <text x="64" y="500" font-size="11" fill="#8c959f">← 你最初卡的就是这一侧</text>
+
+  <!-- RIGHT -->
+  <rect x="480" y="94" width="400" height="440" rx="12" fill="#f0fff4" stroke="#7ee2a8" stroke-width="1.5"/>
+  <text x="504" y="126" font-size="14" font-weight="700" fill="#1a7f37">入口 B · 推荐</text>
+  <text x="504" y="150" font-size="13" fill="#1f2328">Cloud Console → Cloud Shell [&gt;_]</text>
+
+  <rect x="504" y="164" width="352" height="52" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="516" y="184" font-size="11" fill="#59636e">页面</text>
+  <text x="516" y="203" font-size="11" fill="#1a7f37" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">/uplevelingstep/selection</text>
+
+  <text x="504" y="240" font-size="12" fill="#59636e">页面提供的方式</text>
+  <rect x="504" y="250" width="352" height="34" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="518" y="272" font-size="12" fill="#59636e">· 扫描二维码（需发短信）</text>
+  <rect x="504" y="292" width="352" height="34" rx="6" fill="#e6ffec" stroke="#7ee2a8"/>
+  <text x="518" y="314" font-size="12" fill="#1a7f37" font-weight="600">✓ 验证您的电话号码（接收验证码）</text>
+
+  <rect x="504" y="342" width="352" height="60" rx="8" fill="#ffffff" stroke="#7ee2a8"/>
+  <text x="518" y="364" font-size="12" font-weight="600" fill="#1a7f37">这一步是 Google 自己的选项</text>
+  <text x="518" y="386" font-size="11" fill="#59636e">不需要任何第三方工具去"降级"</text>
+
+  <rect x="504" y="418" width="352" height="76" rx="8" fill="#ffffff" stroke="#7ee2a8"/>
+  <text x="518" y="440" font-size="12" font-weight="600" fill="#1a7f37">结果</text>
+  <text x="518" y="462" font-size="12" fill="#1f2328">输入手机号 → 收 6 位码 → 完成</text>
+  <text x="518" y="482" font-size="11" fill="#59636e">完成后回 Antigravity 点 Sign in again</text>
+
+  <text x="504" y="518" font-size="11" fill="#8c959f">前置条件：账号已开启两步验证（否则 Cloud Console 进不去）</text>
+
+  <text x="40" y="568" font-size="11" fill="#8c959f">详细步骤见 docs/verify-flow.md · 实测环境 Windows + Antigravity 2.38.0</text>
+</svg>

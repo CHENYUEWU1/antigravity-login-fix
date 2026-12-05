@@ -3,6 +3,8 @@
 > 面向中国大陆及网络受限环境的 **Google Antigravity 桌面端**登录问题排查与修复手册。
 > 所有结论来自真实环境的逐层日志验证，不是"试试这个"式的玄学清单。
 
+[English](README.en.md) · [验证环节详解](docs/verify-flow.md) · [界面汉化](docs/localization.md) · [日志脱敏](docs/privacy.md)
+
 ---
 
 ## 目录
@@ -81,6 +83,8 @@ Antigravity.exe（Electron 壳，读系统代理）
 
 三层是**依次**通过的：网络不通时，你根本看不到第 2、3 层的报错。所以修完一层会"冒出"新错误，这是正常的进度，不是变糟了。
 
+![三层根因模型](docs/images/root-cause-layers.svg)
+
 ---
 
 ## 4. 方案 A：让 language_server 走代理
@@ -140,6 +144,8 @@ powershell -ExecutionPolicy Bypass -File scripts/diagnose.ps1
 ## 5. 方案 B：绕开"扫码发短信"的验证
 
 这是本仓库最重要的部分。**同样一个验证，入口不同，给你选的方式完全不同。**
+
+![两个验证入口的对比](docs/images/verify-entry-comparison.svg)
 
 | 入口 | 页面 | 提供的方式 | 结果 |
 |---|---|---|---|

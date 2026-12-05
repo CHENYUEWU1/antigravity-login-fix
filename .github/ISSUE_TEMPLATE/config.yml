@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 先读 docs/verify-flow.md
+    url: https://github.com/CHENYUEWU1/antigravity-login-fix/blob/main/docs/verify-flow.md
+    about: 卡在"要发短信"或"验证过了还 ineligible"，这份文档已覆盖八成情况
+  - name: 脱敏指南
+    url: https://github.com/CHENYUEWU1/antigravity-login-fix/blob/main/docs/privacy.md
+    about: 贴日志前请先按这里处理，避免泄露账号与令牌
